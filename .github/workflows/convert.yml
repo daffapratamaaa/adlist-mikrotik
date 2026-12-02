@@ -1,0 +1,144 @@
+name: Update Universal Blocklists
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/convert.yml"
+      - "scripts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: universal-blocklist-update-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Download, Convert & Update
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+
+      - name: Download and convert blocklists
+        run: bash scripts/update.sh
+
+      - name: Verify blocklist format
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+
+          expected_files = {
+              "oisd-big.txt",
+              "oisd-small.txt",
+              "stevenblack.txt",
+              "hagezi-light.txt",
+              "hagezi-normal.txt",
+              "hagezi-pro.txt",
+              "adguard-dns-filter.txt",
+          }
+
+          output_dir = Path("lists")
+          files = {
+              file.name: file
+              for file in output_dir.glob("*.txt")
+          }
+
+          errors = []
+
+          missing = expected_files - files.keys()
+          unexpected = files.keys() - expected_files
+
+          for name in sorted(missing):
+              errors.append(f"Missing expected file: {name}")
+
+          for name in sorted(unexpected):
+              errors.append(f"Unexpected file: {name}")
+
+          domain_pattern = re.compile(
+              r"^(?=.{1,253}$)"
+              r"(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+"
+              r"[a-zA-Z]{2,63}$"
+          )
+
+          for name in sorted(expected_files & files.keys()):
+              file = files[name]
+              lines = file.read_text(encoding="utf-8").splitlines()
+
+              if not lines:
+                  errors.append(f"{name}: File is empty")
+                  continue
+
+              domains = []
+
+              for number, line in enumerate(lines, start=1):
+                  parts = line.split()
+
+                  if len(parts) != 2 or parts[0] != "0.0.0.0":
+                      errors.append(
+                          f"{name}:{number}: Invalid hosts format"
+                      )
+                      continue
+
+                  domain = parts[1]
+
+                  if "*" in domain:
+                      errors.append(
+                          f"{name}:{number}: Wildcard detected"
+                      )
+                      continue
+
+                  if not domain_pattern.fullmatch(domain):
+                      errors.append(
+                          f"{name}:{number}: Invalid domain: {domain}"
+                      )
+                      continue
+
+                  domains.append(domain)
+
+              if domains != sorted(set(domains)):
+                  errors.append(
+                      f"{name}: Domains are not unique and alphabetically sorted"
+                  )
+
+          if errors:
+              print("Blocklist verification failed:")
+              print("\n".join(f"- {error}" for error in errors))
+              sys.exit(1)
+
+          print(f"Verified {len(expected_files)} blocklist files successfully.")
+          PY
+
+      - name: Commit updated blocklists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add lists/
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update universal blocklists [skip ci]"
+            git push
+          fi
+          
