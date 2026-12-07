@@ -16,8 +16,13 @@ LISTS["https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts"]="steve
 
 # HaGeZi
 LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt"]="hagezi-light.txt"
-LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt"]="hagezi-normal.txt"
+LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt"]="hagezi-multi.txt"
 LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt"]="hagezi-pro.txt"
+
+# HaGeZi Legacy
+LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/light.txt"]="hagezi-light-legacy.txt"
+LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/multi.txt"]="hagezi-multi-legacy.txt"
+LISTS["https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt"]="hagezi-pro-legacy.txt"
 
 # AdGuard DNS Filter
 LISTS["https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt"]="adguard-dns-filter.txt"
@@ -51,11 +56,12 @@ for raw_line in source.read_text(
 
     line = raw_line.strip()
 
+    # Ignore empty lines, comments and section headers
     if not line or line.startswith(("#", "!", "[")):
         continue
 
-    # Reject exception rules, regex rules and unsupported modifiers
-    if line.startswith("@@") or line.startswith("/") or "*" in line:
+    # Ignore exception rules, negative rules, regex rules and wildcards
+    if line.startswith(("@@", "-", "/")) or "*" in line:
         continue
 
     candidates = []
