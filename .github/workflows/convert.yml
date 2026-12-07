@@ -52,8 +52,11 @@ jobs:
               "oisd-small.txt",
               "stevenblack.txt",
               "hagezi-light.txt",
-              "hagezi-normal.txt",
+              "hagezi-multi.txt",
               "hagezi-pro.txt",
+              "hagezi-light-legacy.txt",
+              "hagezi-multi-legacy.txt",
+              "hagezi-pro-legacy.txt",
               "adguard-dns-filter.txt",
           }
 
