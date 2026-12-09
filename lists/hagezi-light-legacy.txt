@@ -2349,7 +2349,6 @@
 0.0.0.0 123count.com
 0.0.0.0 123date.me
 0.0.0.0 123easyfix.com
-0.0.0.0 123face.net
 0.0.0.0 123found.com
 0.0.0.0 123fvd.com
 0.0.0.0 123greetin.com
@@ -3634,6 +3633,7 @@
 0.0.0.0 15mxfnk6sw.com
 0.0.0.0 15ryse-cdn-settings.appsflyersdk.com
 0.0.0.0 15te0dysgw8m4sluaakcvol6yfoji1793701206.uaid.vtwenty.com
+0.0.0.0 15to25.com
 0.0.0.0 16000607.fls.doubleclick.net
 0.0.0.0 16000679.fls.doubleclick.net
 0.0.0.0 16011039.fls.doubleclick.net
@@ -5428,7 +5428,6 @@
 0.0.0.0 24x360.com
 0.0.0.0 24x7adservice.com
 0.0.0.0 24x7report.com
-0.0.0.0 25.fp.de.acr.unruly.co
 0.0.0.0 25012fedf22ad92e83a1.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 2501may2024.com
 0.0.0.0 250412.xyz
@@ -8007,7 +8006,6 @@
 0.0.0.0 4.suv.cloudyband.com
 0.0.0.0 4.suv.soliddream.org
 0.0.0.0 4.wear.bravealto.com
-0.0.0.0 40.fp.de.acr.unruly.co
 0.0.0.0 40.nu
 0.0.0.0 40017.cn
 0.0.0.0 40025qo46t09cf4sm506ky314ywie1795812646.uaid.nmrodam.com
@@ -8741,7 +8739,6 @@
 0.0.0.0 49f5340f286a85506aae.cf-prod-eu-proxy.europehog.com
 0.0.0.0 49f7c24cfd0072c9f0f4.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 49ioqq6kt.com
-0.0.0.0 49ivw88hj9.com
 0.0.0.0 49m2mwpb84qfctyk.cfd
 0.0.0.0 49q7bb.cdn-settings.appsflyersdk.com
 0.0.0.0 49q7bb.inapps.appsflyersdk.com
@@ -9069,7 +9066,6 @@
 0.0.0.0 4energy.es
 0.0.0.0 4eokxha0ov.kameleoon.eu
 0.0.0.0 4eric.org
-0.0.0.0 4eyn3s9wj.com
 0.0.0.0 4f03b2ade50efdaaeaf2.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 4f04a3ea59786bd47a65.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 4f1008abe476e26a1c3d.cf-prod-us-proxy.proxyhog.com
@@ -12236,6 +12232,7 @@
 0.0.0.0 6vpeoe.cdn-settings.appsflyersdk.com
 0.0.0.0 6vpeoe.launches.appsflyersdk.com
 0.0.0.0 6w3y38v8gs.kameleoon.io
+0.0.0.0 6w85rh77c39hnr3woelk2gf.cfd
 0.0.0.0 6wacar-cdn-settings.appsflyersdk.com
 0.0.0.0 6wimqscemjcpgmir3h2bndavdqok21796626041.uaid.nmrodam.com
 0.0.0.0 6wl5cg.cdn-settings.appsflyersdk.com
@@ -12249,6 +12246,7 @@
 0.0.0.0 6wzdsf.ru
 0.0.0.0 6x0gmnmz4.com
 0.0.0.0 6x54ktvg4p.kameleoon.eu
+0.0.0.0 6xegvp2jai.com
 0.0.0.0 6xrolf3qomqkoykrp2te.cyou
 0.0.0.0 6y10di5jko.com
 0.0.0.0 6ygce8-cdn-settings.appsflyersdk.com
@@ -15232,7 +15230,6 @@
 0.0.0.0 9.clearparcel.me
 0.0.0.0 9.dead.heatherlilac.biz
 0.0.0.0 9.debutfiddle.com
-0.0.0.0 9.fp.de.acr.unruly.co
 0.0.0.0 9.harp.turkeyorchid.info
 0.0.0.0 9.html-load.cc
 0.0.0.0 9.jazz.flaxstar.pro
@@ -16559,6 +16556,7 @@
 0.0.0.0 9f03ac366db07ff143f1.cf-prod-eu-proxy.europehog.com
 0.0.0.0 9f05d7e5461c90e51dc2.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 9f0f3da1e9aaf166d7d1.cf-prod-us-proxy.proxyhog.com
+0.0.0.0 9f0v3lpzag.com
 0.0.0.0 9f12db5d1d.us.verifysession.uxcam.com
 0.0.0.0 9f140a0c6af4d13e787b.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 9f160d78aad60dd47e20.cf-prod-us-proxy.proxyhog.com
@@ -29157,7 +29155,6 @@
 0.0.0.0 aintere.com
 0.0.0.0 ainxijcegmoux.online
 0.0.0.0 aioan.customers.edgetag.io
-0.0.0.0 aiocwtzty.com
 0.0.0.0 aiopfjpikqblq.space
 0.0.0.0 aipmedia.com
 0.0.0.0 aipsurveyschina.com
@@ -30579,7 +30576,6 @@
 0.0.0.0 analytic.deedcheck.com
 0.0.0.0 analytic.denwidgets.com
 0.0.0.0 analytic.detik.com
-0.0.0.0 analytic.dkkp.com
 0.0.0.0 analytic.doogiestays.com
 0.0.0.0 analytic.edgewoodacademy.com
 0.0.0.0 analytic.efilli.com
@@ -35876,6 +35872,7 @@
 0.0.0.0 analytics.wizebot.tv
 0.0.0.0 analytics.wllv.de
 0.0.0.0 analytics.wmt.digital
+0.0.0.0 analytics.wogi.biz
 0.0.0.0 analytics.wohnnet.at
 0.0.0.0 analytics.wohntrends-shop.com
 0.0.0.0 analytics.wojas.pl
@@ -37375,6 +37372,7 @@
 0.0.0.0 api.totalav.com
 0.0.0.0 api.touch-moblie.com
 0.0.0.0 api.trackbee.ai
+0.0.0.0 api.trackship.shipengine.com
 0.0.0.0 api.trackuity.com
 0.0.0.0 api.transfer.search.miui.com
 0.0.0.0 api.transfer.sec.miui.com
@@ -37418,7 +37416,6 @@
 0.0.0.0 api.yunxish.com
 0.0.0.0 api.zaius.com
 0.0.0.0 api.zanox.com
-0.0.0.0 api.zetaglobal.net
 0.0.0.0 api.zmqdez.ru
 0.0.0.0 api0.tuisong.baidu.com
 0.0.0.0 api1.tuisong.baidu.com
@@ -37782,7 +37779,6 @@
 0.0.0.0 app.koah.ai
 0.0.0.0 app.kulgacdn.com
 0.0.0.0 app.kuvio.io
-0.0.0.0 app.lbeato.store
 0.0.0.0 app.leadsrx.com
 0.0.0.0 app.lifeinside.io
 0.0.0.0 app.linker.hr
@@ -38470,7 +38466,6 @@
 0.0.0.0 armanet.us
 0.0.0.0 armaninofoods.com
 0.0.0.0 armariaamusingvinculo.cyou
-0.0.0.0 armazon.fr
 0.0.0.0 armerbushie.com
 0.0.0.0 armetsgonna.com
 0.0.0.0 armhack.com
@@ -39472,7 +39467,6 @@
 0.0.0.0 attaccoopinion.com
 0.0.0.0 attached-spare.com
 0.0.0.0 attacksveteran.com
-0.0.0.0 attainnumerous.com
 0.0.0.0 attainplatform.io
 0.0.0.0 attainstupelos.cfd
 0.0.0.0 attalidtunisia.com
@@ -40116,7 +40110,6 @@
 0.0.0.0 awbbjmp.com
 0.0.0.0 awberaurir.com
 0.0.0.0 awbqcllwwggff.online
-0.0.0.0 awcarsofj.in
 0.0.0.0 awccu.com.102.112.2o7.net
 0.0.0.0 awcrpu.com
 0.0.0.0 awdddntkckatv.online
@@ -40265,6 +40258,7 @@
 0.0.0.0 axiombid.xml.ak-is2.net
 0.0.0.0 axisbuild.com
 0.0.0.0 axiscoreglobal.com
+0.0.0.0 axisdoctrine.com
 0.0.0.0 axjndvucr.com
 0.0.0.0 axjzikchjstld.space
 0.0.0.0 axkocscuqo.com
@@ -40878,6 +40872,7 @@
 0.0.0.0 b4f76af7bdb68c77082f.cf-prod-eu-proxy.europehog.com
 0.0.0.0 b4ndo8.cdn-settings.appsflyersdk.com
 0.0.0.0 b4q.ru
+0.0.0.0 b4t8i4xef9y4ohzjq7it3.cfd
 0.0.0.0 b4ytr5-cdn-settings.appsflyersdk.com
 0.0.0.0 b4ytr5-conversions.appsflyersdk.com
 0.0.0.0 b4ytr5-inapps.appsflyersdk.com
@@ -41059,7 +41054,6 @@
 0.0.0.0 b7f1f9c1cc5a79747c7a.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 b7f422dbf9881f02a9cd.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 b7f4d1c45e1a4b6e6368.cf-prod-us-proxy.proxyhog.com
-0.0.0.0 b7f6867m0u.com
 0.0.0.0 b7fd911123d1aa15cad5.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 b7fe9d5572b16f0ddacc.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 b7gs55.cdn-settings.appsflyersdk.com
@@ -41425,17 +41419,8 @@
 0.0.0.0 balanceddesert.com
 0.0.0.0 balancedpasta.info
 0.0.0.0 balancelouisville.com
-0.0.0.0 balancer-00.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-01.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-02.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-03.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-04.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-05.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-06.static.ssp-prod-use1.zetaglobal.io
-0.0.0.0 balancer-07.static.ssp-prod-use1.zetaglobal.io
 0.0.0.0 balancer.bidderstack.com
 0.0.0.0 balancer.devtodev.com
-0.0.0.0 balancer.static.ssp-prod-use1.zetaglobal.io
 0.0.0.0 balancerr.bidderstack.com
 0.0.0.0 balaraoequinia.cyou
 0.0.0.0 balasesersatz.com
@@ -44719,7 +44704,6 @@
 0.0.0.0 blurtsunbury.cyou
 0.0.0.0 blushingbeast.com
 0.0.0.0 blushingbread.com
-0.0.0.0 blushingexpert.pro
 0.0.0.0 blutonic.cpm.ak-is2.net
 0.0.0.0 blutonic.rtb-apac-v4.ak-is2.net
 0.0.0.0 blutonic.rtb-useast-v4.ak-is2.net
@@ -44763,7 +44747,6 @@
 0.0.0.0 bmdffai.customers.1p-data.co
 0.0.0.0 bmdlexeunvdbt.site
 0.0.0.0 bmdnama7x6mkjr64fsotpbygvku3s1793895777.uaid.vtwenty.com
-0.0.0.0 bme-communication-tracker.eks-b.zme-prod-use1.zetaglobal.io
 0.0.0.0 bmedia.justservingfiles.net
 0.0.0.0 bmefkyuauinps.space
 0.0.0.0 bmetric.com
@@ -46480,6 +46463,7 @@
 0.0.0.0 bwdhsqfsnouki.site
 0.0.0.0 bwezic7.alphonso.tv
 0.0.0.0 bwgrandeprairie.com
+0.0.0.0 bwgtqwn7m2fknhkx1nx8zl2nm555.cfd
 0.0.0.0 bwinpartypartners.com
 0.0.0.0 bwjfxoctukxkh.space
 0.0.0.0 bwjwm.cn
@@ -48756,7 +48740,6 @@
 0.0.0.0 cartx.cloud
 0.0.0.0 carvana.hrzn-nxt.com
 0.0.0.0 carvecakes.com
-0.0.0.0 carvedseptembernest.com
 0.0.0.0 carverarist.qpon
 0.0.0.0 carvolheed.cfd
 0.0.0.0 carvonecerebra.cfd
@@ -51410,7 +51393,6 @@
 0.0.0.0 chip.performax.cz
 0.0.0.0 chip.vgwort-de.2cnt.net
 0.0.0.0 chipawo.org
-0.0.0.0 chipleader.com
 0.0.0.0 chipmanksmochus.com
 0.0.0.0 chipnarrativefatherinlaw.com
 0.0.0.0 chiptuner.pro
@@ -56456,6 +56438,7 @@
 0.0.0.0 curyrentattrib.info
 0.0.0.0 cuseczoilism.click
 0.0.0.0 cusok.ru
+0.0.0.0 custodycraveretard.com
 0.0.0.0 custom-domain.airbridge.io
 0.0.0.0 custom-log-sg.ap-southeast-1.log.aliyuncs.com
 0.0.0.0 custom.withcabin.com
@@ -60878,7 +60861,6 @@
 0.0.0.0 deutest-relay.iocnt.net
 0.0.0.0 deutontaper.cyou
 0.0.0.0 deutschepostag.112.2o7.net
-0.0.0.0 deutschjobs.xyz
 0.0.0.0 deuxseethe.com
 0.0.0.0 dev-analytics.gamespot.ch
 0.0.0.0 dev-api.adnz.co
@@ -61499,6 +61481,7 @@
 0.0.0.0 dimoriceplot.com
 0.0.0.0 dimpled-plan.com
 0.0.0.0 dimqtugkwxzrq.site
+0.0.0.0 dimwitteddinner.pro
 0.0.0.0 dimxdtixyhxsg.site
 0.0.0.0 dinecare.org
 0.0.0.0 dinepalli.com
@@ -61921,7 +61904,6 @@
 0.0.0.0 dks9sv.launches.appsflyersdk.com
 0.0.0.0 dksperf.btttag.com
 0.0.0.0 dktr03lf4tq7h.cloudfront.net
-0.0.0.0 dkuoxtdptdmupt.com
 0.0.0.0 dkupaw9ae63a8.cloudfront.net
 0.0.0.0 dkvtbjavjme96.cloudfront.net
 0.0.0.0 dkwwiibjjvawu.website
@@ -62045,11 +62027,11 @@
 0.0.0.0 dm-hl.toutiao.com
 0.0.0.0 dm-sg.hybrid.ai
 0.0.0.0 dm-us.hybrid.ai
-0.0.0.0 dm.51okc.com
 0.0.0.0 dm.bytedance.com
 0.0.0.0 dm.hybrid.ai
 0.0.0.0 dm.pstatp.com
 0.0.0.0 dm.rimpleoopak.com
+0.0.0.0 dm.slim01.jp
 0.0.0.0 dm.toutiao.com
 0.0.0.0 dm.xiazaibao.xunlei.com
 0.0.0.0 dm.zjut.cc
@@ -63973,6 +63955,7 @@
 0.0.0.0 e-referrer.com
 0.0.0.0 e-reputation.edu.eu
 0.0.0.0 e-serviceparts.info
+0.0.0.0 e-tabs.com
 0.0.0.0 e-taekwang.com
 0.0.0.0 e-traffix.de
 0.0.0.0 e-u1.ubixioe.com
@@ -63999,7 +63982,6 @@
 0.0.0.0 e.acuityplatform.com
 0.0.0.0 e.aimerce.ai
 0.0.0.0 e.api.bliink.io
-0.0.0.0 e.apostadinho1.com
 0.0.0.0 e.axon.ai
 0.0.0.0 e.bad.news
 0.0.0.0 e.baidu.com
@@ -66116,10 +66098,6 @@
 0.0.0.0 ekrjoo.cdn-settings.appsflyersdk.com
 0.0.0.0 ekrjoo.inapps.appsflyersdk.com
 0.0.0.0 ekrjoo.launches.appsflyersdk.com
-0.0.0.0 eks-a.zme-prod-use1.zetaglobal.io
-0.0.0.0 eks-a.zmp-prod-euw1.zetaglobal.io
-0.0.0.0 eks-b.zme-prod-use1.zetaglobal.io
-0.0.0.0 eks-c.zme-prod-use1.zetaglobal.io
 0.0.0.0 eks-cs-matomo-prd-1445804132.ap-southeast-2.elb.amazonaws.com
 0.0.0.0 eks.hotjar.com
 0.0.0.0 ektxsfkdnciut.space
@@ -66206,7 +66184,9 @@
 0.0.0.0 elektromedis.com
 0.0.0.0 elelasticalsdebat.org
 0.0.0.0 elelongservice.com
+0.0.0.0 elementarypoetry.pro
 0.0.0.0 elementarysinger.com
+0.0.0.0 elementarywhole.com
 0.0.0.0 elementr.go2affise.com
 0.0.0.0 elementunit.com
 0.0.0.0 elemoltwigful.com
@@ -67359,7 +67339,6 @@
 0.0.0.0 espaces-clients.fr
 0.0.0.0 espacio351.com
 0.0.0.0 espartocourtin.com
-0.0.0.0 espayutnluzem.store
 0.0.0.0 espebwvbducri.space
 0.0.0.0 especiallybeforehand.com
 0.0.0.0 espionsnap.fr
@@ -70232,6 +70211,7 @@
 0.0.0.0 fad71516cfe586508454.cf-prod-us-proxy.proxyhog.com
 0.0.0.0 fadedsnow.com
 0.0.0.0 fads.online
+0.0.0.0 fadsanz.com
 0.0.0.0 fadsims.com
 0.0.0.0 fadskis.com
 0.0.0.0 fae.yazio-analytics.com
@@ -71469,7 +71449,6 @@
 0.0.0.0 fichesflutier.qpon
 0.0.0.0 fickletewing.com
 0.0.0.0 fickley.com
-0.0.0.0 fickotstuk.space
 0.0.0.0 ficopranced.com
 0.0.0.0 ficrgqzecanuv.space
 0.0.0.0 ficulaervil.cyou
@@ -72674,7 +72653,6 @@
 0.0.0.0 formyldunst.com
 0.0.0.0 forologikespllirofories.firebaseapp.com
 0.0.0.0 forologikespllirofories.web.app
-0.0.0.0 foronhausgeraete.de
 0.0.0.0 forrent.com.112.2o7.net
 0.0.0.0 forrentargentina.com.ar
 0.0.0.0 forroundprince.com
@@ -74344,7 +74322,6 @@
 0.0.0.0 gacor.vin
 0.0.0.0 gacor.zone
 0.0.0.0 gacraft.jp
-0.0.0.0 gacurad9559.net
 0.0.0.0 gacz.hit.gemius.pl
 0.0.0.0 gadata.motorpresse.de
 0.0.0.0 gadgetfortunatelysunny.com
@@ -75714,7 +75691,6 @@
 0.0.0.0 gid-gdi-external.meitustat.com
 0.0.0.0 gid.tapapis.cn
 0.0.0.0 giddy.cc
-0.0.0.0 giddyreport.com
 0.0.0.0 gideonlnr.cyou
 0.0.0.0 giedcastled.com
 0.0.0.0 giefsk.cdn-settings.appsflyersdk.com
@@ -81142,7 +81118,6 @@
 0.0.0.0 hundredthslickstarboard.com
 0.0.0.0 hung.ch
 0.0.0.0 hungry-cross.afafb.com
-0.0.0.0 hunkvoluntaryanalogy.com
 0.0.0.0 hunneijvjgcqy.site
 0.0.0.0 hunt.aforearound.com
 0.0.0.0 hunt.amuseddish.com
@@ -81863,7 +81838,6 @@
 0.0.0.0 iab.temporary.site
 0.0.0.0 iabargentina.com.ar
 0.0.0.0 iabgniy.cc
-0.0.0.0 iaburdjxqnwoq.com
 0.0.0.0 iachpi.icu
 0.0.0.0 iaczomkixcfat.website
 0.0.0.0 iad-03.appboy.com
@@ -82249,8 +82223,6 @@
 0.0.0.0 identify.hotjar.com
 0.0.0.0 identify.tankeai.com
 0.0.0.0 identifycertainlybookie.com
-0.0.0.0 identity-people-api-rest.eks-a.zmp-prod-euw1.zetaglobal.io
-0.0.0.0 identity-people-api-rest.eks-c.zme-prod-use1.zetaglobal.io
 0.0.0.0 identity.ads.roku.com
 0.0.0.0 identity.browserapps.amazon.de
 0.0.0.0 identity.swrve.com
@@ -84085,7 +84057,6 @@
 0.0.0.0 instinctperception52.com
 0.0.0.0 instinctsharpsharp.com
 0.0.0.0 institto.casa
-0.0.0.0 institutionnounreverend.com
 0.0.0.0 instore.biz
 0.0.0.0 instreamatic.com
 0.0.0.0 instreamvideo.ru
@@ -86232,6 +86203,7 @@
 0.0.0.0 jiehsiazrrkql.site
 0.0.0.0 jiesnybbvihbm.space
 0.0.0.0 jiffspedetic.rest
+0.0.0.0 jiffymagnifiersubarctic.com
 0.0.0.0 jifhntjtfvhvh.online
 0.0.0.0 jifikwqzupjmz.site
 0.0.0.0 jiggasha.com
@@ -86436,7 +86408,6 @@
 0.0.0.0 jljnh.top
 0.0.0.0 jlkwx.rttrk.com
 0.0.0.0 jlm-muenchen.de
-0.0.0.0 jlmspraypezct.com
 0.0.0.0 jlmzyefsoheod.online
 0.0.0.0 jlnhxcfbkwgnl.space
 0.0.0.0 jlnyjmnwobsck.website
@@ -86572,7 +86543,6 @@
 0.0.0.0 jobcqxflbyrbj.website
 0.0.0.0 jobindex.piwik.pro
 0.0.0.0 jobobike.de
-0.0.0.0 jobp.umeng.com.gds.alibabadns.com
 0.0.0.0 jobquarters.com
 0.0.0.0 jobsnwebdisk.fls-na.jobsewebdisk.jobsvwebdisk.jobsiwebdisk.jobscwebdisk.jobsewebdisk.vendorcentral.jobs.amazon.co.za
 0.0.0.0 jobspharma.com
@@ -86630,6 +86600,7 @@
 0.0.0.0 joinads.me
 0.0.0.0 joincrore.push4site.com
 0.0.0.0 joinerysolutions.com
+0.0.0.0 joingroovy.com
 0.0.0.0 joinmassive.com
 0.0.0.0 joinmy.site
 0.0.0.0 joinpropeller.com
@@ -90134,6 +90105,7 @@
 0.0.0.0 kyajk.ttrk.io
 0.0.0.0 kyanizethruvflaxen.cyou
 0.0.0.0 kyarame.com
+0.0.0.0 kyb1q8k9i41np7j.cfd
 0.0.0.0 kyc-holdings.com
 0.0.0.0 kycgpl-cdn-settings.appsflyersdk.com
 0.0.0.0 kycgpl-launches.appsflyersdk.com
@@ -90909,6 +90881,7 @@
 0.0.0.0 lbch-vip001.bidder.taboola.com
 0.0.0.0 lbcku.customers.edgetag.io
 0.0.0.0 lbdntfvcafqjp.online
+0.0.0.0 lbeato.store
 0.0.0.0 lbefscvpuihal.website
 0.0.0.0 lbemr.customers.edgetag.io
 0.0.0.0 lbero.it
@@ -93199,6 +93172,7 @@
 0.0.0.0 logging.thefragranceshop.co.uk
 0.0.0.0 logging.to
 0.0.0.0 logging.vstlsrv.com
+0.0.0.0 logging.zozo.com
 0.0.0.0 logging1.unicorncasino.link
 0.0.0.0 loggw-ex.alipay.com
 0.0.0.0 loggw-exsdk.alipay.com
@@ -93676,7 +93650,6 @@
 0.0.0.0 lphzghnxjvujh.online
 0.0.0.0 lpiclzjsiwsaw.online
 0.0.0.0 lpirusci.in
-0.0.0.0 lpizibqu.in
 0.0.0.0 lplimjxiyx.com
 0.0.0.0 lplouu.inapps.appsflyersdk.com
 0.0.0.0 lplrdwhryrtpg.online
@@ -93828,7 +93801,6 @@
 0.0.0.0 lsfcutijcptpd.site
 0.0.0.0 lskug.customers.edgetag.io
 0.0.0.0 lsngyyvwjojmm.online
-0.0.0.0 lsnwufsobvd.com
 0.0.0.0 lso9pz.cdn-settings.appsflyersdk.com
 0.0.0.0 lso9pz.inapps.appsflyersdk.com
 0.0.0.0 lso9pz.launches.appsflyersdk.com
@@ -94023,7 +93995,6 @@
 0.0.0.0 lunaryfinance.com
 0.0.0.0 lunchroomlock.com
 0.0.0.0 lunetoisinggawked.cfd
-0.0.0.0 lunettesreplique.fr
 0.0.0.0 lungepinesapunchary.cyou
 0.0.0.0 lunimei.vip
 0.0.0.0 luniteck.com
@@ -94091,9 +94062,6 @@
 0.0.0.0 luxcash.ru
 0.0.0.0 luxcdn.com
 0.0.0.0 luxebijouxpascher.fr
-0.0.0.0 luxelunettespascher.fr
-0.0.0.0 luxeparfumpascher.fr
-0.0.0.0 luxeparfumreplique.fr
 0.0.0.0 luxerone.events-stream-svc.cordial.io
 0.0.0.0 luxins.net
 0.0.0.0 luxup.ru
@@ -94127,7 +94095,6 @@
 0.0.0.0 lv3f2bqnb.com
 0.0.0.0 lv6od3a4sz12.ddns.dataunlocker.com
 0.0.0.0 lvbelptfwsiow.space
-0.0.0.0 lvbviraopkjr.com
 0.0.0.0 lvbvr.customers.edgetag.io
 0.0.0.0 lvdcqcxccqwrx.site
 0.0.0.0 lvditoys.com
@@ -100454,6 +100421,7 @@
 0.0.0.0 mexicocatamarans.com
 0.0.0.0 mexicotabs.com
 0.0.0.0 mexicovacations.com.122.2o7.net
+0.0.0.0 meyerenergie.com
 0.0.0.0 mezima.com
 0.0.0.0 mezquitashery.com
 0.0.0.0 mezuzasuna.shop
@@ -103652,7 +103620,6 @@
 0.0.0.0 nak.temporary.site
 0.0.0.0 nakedanalytics.net
 0.0.0.0 nakedly.ai
-0.0.0.0 nakitbahis.one
 0.0.0.0 nakooverawn.cyou
 0.0.0.0 naldmskioioui.site
 0.0.0.0 nalitek.com
@@ -104616,7 +104583,6 @@
 0.0.0.0 nhyxfy.launches.appsflyersdk.com
 0.0.0.0 nhzoldfdnzhjt.site
 0.0.0.0 nhzpxaxcajefg.website
-0.0.0.0 nhzwttjyknyc.com
 0.0.0.0 ni-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 ni.deputespuszta.qpon
 0.0.0.0 ni.favourvermix.com
@@ -105270,6 +105236,7 @@
 0.0.0.0 novanet.vn
 0.0.0.0 novaon.asia
 0.0.0.0 novaon.vn
+0.0.0.0 novaonads.com
 0.0.0.0 novaonx.com
 0.0.0.0 novartisoncology.com.102.122.2o7.net
 0.0.0.0 novartisoncology.us.102.122.2o7.net
@@ -105581,7 +105548,6 @@
 0.0.0.0 ntmzw.eat.attntags.com
 0.0.0.0 ntntmjorwgqed.site
 0.0.0.0 ntp.temporary.site
-0.0.0.0 ntprtjqc.zizzi.dk
 0.0.0.0 ntpyrbdgxzpjxy.com
 0.0.0.0 ntracker-collector.naver.com
 0.0.0.0 ntrb.qc.coccoc.com
@@ -107392,7 +107358,6 @@
 0.0.0.0 onsclick.com
 0.0.0.0 onscroll.com
 0.0.0.0 onsgp.customers.edgetag.io
-0.0.0.0 onsite-recs-external.eks-a.zme-prod-use1.zetaglobal.io
 0.0.0.0 onsitestats.bluecore.com
 0.0.0.0 onsultingco.com
 0.0.0.0 onsxxhccetiru.online
@@ -107889,9 +107854,6 @@
 0.0.0.0 orillontorero.cyou
 0.0.0.0 orion-scheduling.ai
 0.0.0.0 orion.bendingspoons.com
-0.0.0.0 orion.europe-west9.gcp.omnitagjs.com
-0.0.0.0 orion.us-east4.gcp.omnitagjs.com
-0.0.0.0 orion.us-west1.gcp.omnitagjs.com
 0.0.0.0 orionkeraily.fi
 0.0.0.0 oritooep.win
 0.0.0.0 oriwp6.cdn-settings.appsflyersdk.com
@@ -108254,7 +108216,6 @@
 0.0.0.0 otpi0g.inapps.appsflyersdk.com
 0.0.0.0 otpi0g.launches.appsflyersdk.com
 0.0.0.0 otpi0g.pia.appsflyersdk.com
-0.0.0.0 otqrunduqtcu.in
 0.0.0.0 otrack.kueezrtb.com
 0.0.0.0 otrestaurant.com.102.112.2o7.net
 0.0.0.0 otrestaurant.com.112.2o7.net
@@ -108620,6 +108581,7 @@
 0.0.0.0 ozcxapzkppgke.space
 0.0.0.0 ozdookx6.alphonso.tv
 0.0.0.0 ozeanrudern.de
+0.0.0.0 ozempic-koupit247.com
 0.0.0.0 ozf4iek3.xyz
 0.0.0.0 ozgyhq.cdn-settings.appsflyersdk.com
 0.0.0.0 ozgyhq.inapps.appsflyersdk.com
@@ -109963,7 +109925,6 @@
 0.0.0.0 peohi.customers.edgetag.io
 0.0.0.0 peonspulsers.com
 0.0.0.0 people-group.su
-0.0.0.0 people.api.zetaglobal.net
 0.0.0.0 people.com.102.122.2o7.net
 0.0.0.0 people.com.122.2o7.net
 0.0.0.0 peopleenespanol.com.122.2o7.net
@@ -110097,7 +110058,6 @@
 0.0.0.0 peryuck.com
 0.0.0.0 perzonalization.com
 0.0.0.0 pesagereekapii.cyou
-0.0.0.0 pesezupdbt.com
 0.0.0.0 pesktop.com
 0.0.0.0 peskycrash.com
 0.0.0.0 peslit-cdn-settings.appsflyersdk.com
@@ -110184,7 +110144,6 @@
 0.0.0.0 pfm.promo
 0.0.0.0 pfmlzsxbuvrnp.space
 0.0.0.0 pfnqesxz.com
-0.0.0.0 pfoobfvapw.in
 0.0.0.0 pforv.customers.edgetag.io
 0.0.0.0 pfp.sina.com.cn
 0.0.0.0 pfqhnbn.pa-cd.com
@@ -110681,6 +110640,7 @@
 0.0.0.0 pitmanmusic.com
 0.0.0.0 pitpitharbi.cfd
 0.0.0.0 pitrisfinnack.rest
+0.0.0.0 pitrisquaife.click
 0.0.0.0 pitstopautoparts.com.102.122.2o7.net
 0.0.0.0 pittedshends.cfd
 0.0.0.0 pituitefauns.rest
@@ -112581,6 +112541,7 @@
 0.0.0.0 pop.unitedgate.co.jp
 0.0.0.0 pop6.com
 0.0.0.0 popads.media
+0.0.0.0 popads.net
 0.0.0.0 popadscdn.net
 0.0.0.0 popc-dir-eu.vvhepvilma.info
 0.0.0.0 popcap.com.122.2o7.net
@@ -113481,6 +113442,7 @@
 0.0.0.0 privatecondition.com
 0.0.0.0 privategame.xyz
 0.0.0.0 privatproxy-blog.com
+0.0.0.0 privnetads.com
 0.0.0.0 privrebinds.click
 0.0.0.0 privymktg.com
 0.0.0.0 prizefamily.com
@@ -114894,7 +114856,6 @@
 0.0.0.0 pxud8t.register.appsflyersdk.com
 0.0.0.0 pxvoyuez.com
 0.0.0.0 pxwcfmrrqcybi.online
-0.0.0.0 pxwugnasuvxl.com
 0.0.0.0 pxwwygyc799gj5i5fykgq.cfd
 0.0.0.0 pxxnz4.cdn-settings.appsflyersdk.com
 0.0.0.0 pxxnz4.launches.appsflyersdk.com
@@ -115735,7 +115696,6 @@
 0.0.0.0 qovzo1zpjgjz3784hwr8tguc9qiou1795818735.uaid.vtwenty.com
 0.0.0.0 qowdsolvftdcx.space
 0.0.0.0 qoxidica.cdnfree.org
-0.0.0.0 qozkbwkxygxlrs.com
 0.0.0.0 qp5js.rdtk.io
 0.0.0.0 qp97se4uxsi1qbd5llp1.viomil.ro
 0.0.0.0 qpaju.customers.edgetag.io
@@ -116597,7 +116557,6 @@
 0.0.0.0 rads.robox.agency
 0.0.0.0 radsieg-relay.iocnt.net
 0.0.0.0 radsport-relay.iocnt.net
-0.0.0.0 radtrikotoutlet.de
 0.0.0.0 radtrikottourdefrance.de
 0.0.0.0 raekmwtgaorer.site
 0.0.0.0 raeonsgcxhjtk.site
@@ -117313,7 +117272,6 @@
 0.0.0.0 redirect.adconion.com
 0.0.0.0 redirect.admeking.com
 0.0.0.0 redirect.appia.com
-0.0.0.0 redirect.eks-b.zme-prod-use1.zetaglobal.io
 0.0.0.0 redirect.frontend.weborama.fr
 0.0.0.0 redirect.networkbench.com
 0.0.0.0 redirect.pandora.xiaomi.com
@@ -124061,6 +124019,7 @@
 0.0.0.0 rundidangedhouss.qpon
 0.0.0.0 rundsp.com
 0.0.0.0 runecast.biz
+0.0.0.0 runerose.xyz
 0.0.0.0 runetki.co
 0.0.0.0 runforrest.otz.de
 0.0.0.0 runforrest.thueringer-allgemeine.de
@@ -124175,6 +124134,7 @@
 0.0.0.0 rwfcnxvxpxuxf.site
 0.0.0.0 rwfhc.eat.attntags.com
 0.0.0.0 rwgvmsieccxdw.site
+0.0.0.0 rwh65noknu.com
 0.0.0.0 rwhxz.space
 0.0.0.0 rwhyrlb8r2.com
 0.0.0.0 rwipoobfobwun.site
@@ -125760,6 +125720,7 @@
 0.0.0.0 scounter.rambler.ru
 0.0.0.0 scout.co.za
 0.0.0.0 scout.data.funkedigital.de
+0.0.0.0 scoutefy.com
 0.0.0.0 scoutervayu.com
 0.0.0.0 scowljkqwjtvj.online
 0.0.0.0 scowlsdensus.cyou
@@ -131871,7 +131832,6 @@
 0.0.0.0 spin-mama-casino.fr
 0.0.0.0 spin.adspirit.de
 0.0.0.0 spin83qr.com
-0.0.0.0 spinbara-online.de
 0.0.0.0 spinbox.net
 0.0.0.0 spinbox.techtracker.com
 0.0.0.0 spinbox.versiontracker.com
@@ -131918,6 +131878,7 @@
 0.0.0.0 splashandroll.com
 0.0.0.0 splask-analytics.jdn.gov.my
 0.0.0.0 splendid-garage.com
+0.0.0.0 splendid-wash.pro
 0.0.0.0 splendidanise.com
 0.0.0.0 splendidaspen.com
 0.0.0.0 splendidlinen.com
@@ -132750,7 +132711,6 @@
 0.0.0.0 ssp-lb-do-eu3.taxssp.com
 0.0.0.0 ssp-pix.adstk.io
 0.0.0.0 ssp-prod-eastus-nonmutt.trafficmanager.net
-0.0.0.0 ssp-prod-use1.zetaglobal.io
 0.0.0.0 ssp-rambler.ad-tech.ru
 0.0.0.0 ssp-rtb-eu.sape.ru
 0.0.0.0 ssp-rtb-ru.sape.ru
@@ -135007,7 +134967,6 @@
 0.0.0.0 static.smilewanted.com
 0.0.0.0 static.sourcetobin.com
 0.0.0.0 static.sppopups.com
-0.0.0.0 static.ssp-prod-use1.zetaglobal.io
 0.0.0.0 static.streameye.net
 0.0.0.0 static.subiz.com
 0.0.0.0 static.sunmedia.tv
@@ -135048,7 +135007,6 @@
 0.0.0.0 static.xoalt.com
 0.0.0.0 static.yieldmo.com
 0.0.0.0 static.yrtace.com
-0.0.0.0 static.zme-prod-use1.zetaglobal.io
 0.0.0.0 static.zotabox.com
 0.0.0.0 static.zucks.net.zimg.jp
 0.0.0.0 static.zuuvicdn.com
@@ -135491,6 +135449,7 @@
 0.0.0.0 stats.eckert-schulen.de
 0.0.0.0 stats.editorei.de
 0.0.0.0 stats.ehandel.se
+0.0.0.0 stats.eliasruiz.com
 0.0.0.0 stats.elkander.nl
 0.0.0.0 stats.emol.com
 0.0.0.0 stats.enableme.org
@@ -136871,8 +136830,6 @@
 0.0.0.0 svc-2-analytics-usf.hotyon.com
 0.0.0.0 svc-3-analytics-usf.hotyon.com
 0.0.0.0 svc-8-analytics-usf.hotyon.com
-0.0.0.0 svc-identity-people-api-rest.static.zme-prod-use1.zetaglobal.io
-0.0.0.0 svc-recs-onsite-recs-external-rest.static.zme-prod-use1.zetaglobal.io
 0.0.0.0 svc-test.piwik.pro
 0.0.0.0 svc.potiongang.fr
 0.0.0.0 svc.trueprofit.io
@@ -137755,6 +137712,7 @@
 0.0.0.0 t2hgsuzjmfq9gkhcwctli8ivmqgmh1793756197.uaid.vtwenty.com
 0.0.0.0 t2k1b4.inapps.appsflyersdk.com
 0.0.0.0 t2k1b4.launches.appsflyersdk.com
+0.0.0.0 t2yaew3kt1.com
 0.0.0.0 t3.a.market.xiaomi.com
 0.0.0.0 t3.aboutyou.com
 0.0.0.0 t3.aboutyou.de
@@ -142230,7 +142188,6 @@
 0.0.0.0 track.analitycs.net
 0.0.0.0 track.analytics.services.gov.ie
 0.0.0.0 track.anchorfree.com
-0.0.0.0 track.api.zetaglobal.net
 0.0.0.0 track.appier.net
 0.0.0.0 track.applicaster.com
 0.0.0.0 track.appsflyer.com
@@ -143975,7 +143932,6 @@
 0.0.0.0 tulsaworld.com.102.112.2o7.net
 0.0.0.0 tulsaworld.com.112.2o7.net
 0.0.0.0 tulsiveep.click
-0.0.0.0 tulsjfvn.com
 0.0.0.0 tumabeni.com
 0.0.0.0 tumbekmetage.com
 0.0.0.0 tumblers2order.com
@@ -147382,7 +147338,6 @@
 0.0.0.0 uxkcse.launches.appsflyersdk.com
 0.0.0.0 uxlog-api.danawa.com
 0.0.0.0 uxoanimebvoln.website
-0.0.0.0 uxsyynwodf.com
 0.0.0.0 uxtjkhjlfhdgytytufyiguoq-k6turdgfh2gtzytu34ti.teemill.com
 0.0.0.0 uxviteyylmlj79jwlbm7kjl6.cfd
 0.0.0.0 uxxsag.adrevenue.appsflyersdk.com
@@ -150515,7 +150470,6 @@
 0.0.0.0 warrenswhet.cyou
 0.0.0.0 warrior.com.102.112.2o7.net
 0.0.0.0 warslerufology.cyou
-0.0.0.0 warumbistdusoarm.space
 0.0.0.0 warungpoker.com
 0.0.0.0 warwickvalleyliving.com
 0.0.0.0 warxattaj.in
@@ -151627,7 +151581,6 @@
 0.0.0.0 wickiupacidify.qpon
 0.0.0.0 wicktilled.cyou
 0.0.0.0 wicmdokqlpdso.space
-0.0.0.0 wicquokgawd.com
 0.0.0.0 widdit.com
 0.0.0.0 widdlemonoid.com
 0.0.0.0 widengle.com
@@ -153000,7 +152953,6 @@
 0.0.0.0 www.dirlink.net
 0.0.0.0 www.displayoptoffers.com
 0.0.0.0 www.displayvertising.com
-0.0.0.0 www.dkuoxtdptdmupt.com
 0.0.0.0 www.dmpcloud.net
 0.0.0.0 www.dnutqqughqjsn.com
 0.0.0.0 www.domodomain.com
@@ -153025,7 +152977,6 @@
 0.0.0.0 www.ed-sys.net
 0.0.0.0 www.ee99654712225.com
 0.0.0.0 www.ee99678923512.com
-0.0.0.0 www.ee99678929865.vip
 0.0.0.0 www.ehicdgehflpdct.com
 0.0.0.0 www.ejd1s4io.com
 0.0.0.0 www.ejdbpregfygg.com
@@ -153097,14 +153048,12 @@
 0.0.0.0 www.hollow-mortgage.pro
 0.0.0.0 www.hotjar.com
 0.0.0.0 www.hsm-maschinen.com
-0.0.0.0 www.iaburdjxqnwoq.com
 0.0.0.0 www.ibillboard.com
 0.0.0.0 www.iconmediapixel-ipv4.com
 0.0.0.0 www.iconmediapixel.com
 0.0.0.0 www.iflirts.com
 0.0.0.0 www.ighogaish.com
 0.0.0.0 www.iipvhcvoajpch.com
-0.0.0.0 www.illexamination.pro
 0.0.0.0 www.ilounge.com
 0.0.0.0 www.imcounter.com
 0.0.0.0 www.imglnkx.com
@@ -153166,7 +153115,6 @@
 0.0.0.0 www.longwear.pro
 0.0.0.0 www.loosesection.com
 0.0.0.0 www.lpxieleqyrahbd.com
-0.0.0.0 www.lsnwufsobvd.com
 0.0.0.0 www.luckyorange.com
 0.0.0.0 www.ludashi.com
 0.0.0.0 www.luvlabo.jp
@@ -153252,7 +153200,6 @@
 0.0.0.0 www.pullcf.com
 0.0.0.0 www.pupmdphgci.com
 0.0.0.0 www.pwlzrgbk.com
-0.0.0.0 www.pxwugnasuvxl.com
 0.0.0.0 www.qbzgfxak.com
 0.0.0.0 www.qchannel03.cn
 0.0.0.0 www.qhjpixiwyikxn.com
@@ -153366,7 +153313,6 @@
 0.0.0.0 www.ufmysjho.com
 0.0.0.0 www.ugdturner.com
 0.0.0.0 www.uirkxbjyu.com
-0.0.0.0 www.uluhflyvyihwfm.com
 0.0.0.0 www.umeng.com
 0.0.0.0 www.undertone.com
 0.0.0.0 www.unlinedsound.com
@@ -153376,7 +153322,6 @@
 0.0.0.0 www.usemax.de
 0.0.0.0 www.usemaxserver.de
 0.0.0.0 www.useraction.de
-0.0.0.0 www.uxsyynwodf.com
 0.0.0.0 www.uzwpszhfnnqz.com
 0.0.0.0 www.vafbmmsda.com
 0.0.0.0 www.vbhvnupgrjtgj.com
@@ -153406,7 +153351,6 @@
 0.0.0.0 www.welect.de
 0.0.0.0 www.wenoolgo.icu
 0.0.0.0 www.wfirmvvxyn.com
-0.0.0.0 www.wfktgtdck.com
 0.0.0.0 www.whataboutnews.com
 0.0.0.0 www.whitenoisenews.com
 0.0.0.0 www.windows-pro.net
@@ -156511,7 +156455,6 @@
 0.0.0.0 zeta-568626cc1fcb4a.pingpong.us
 0.0.0.0 zeta-live.getsquirrel.co
 0.0.0.0 zeta.com
-0.0.0.0 zetaglobal.io
 0.0.0.0 zetahit.click
 0.0.0.0 zety.de
 0.0.0.0 zeus.developershed.com
@@ -156772,7 +156715,6 @@
 0.0.0.0 zkcmpkvh3cjzpxrs8lguabvdk3qru1791163933.uaid.vtwenty.com
 0.0.0.0 zkcpwl-launches.appsflyersdk.com
 0.0.0.0 zkdq2.rdtk.io
-0.0.0.0 zketaftivxan.in
 0.0.0.0 zkfwz.eat.attntags.com
 0.0.0.0 zkgbp.customers.edgetag.io
 0.0.0.0 zkgn5s.cdn-settings.appsflyersdk.com
@@ -156861,7 +156803,6 @@
 0.0.0.0 zmcfztc2.alphonso.tv
 0.0.0.0 zmdjt.eat.attntags.com
 0.0.0.0 zmdvideo.rtb-useast.ak-is2.net
-0.0.0.0 zme-prod-use1.zetaglobal.io
 0.0.0.0 zmedia.com
 0.0.0.0 zmeo1qph9mc3r6pyhw8.cfd
 0.0.0.0 zmepmwhey7.alphonso.tv
@@ -156874,8 +156815,6 @@
 0.0.0.0 zmlxic.launches.appsflyersdk.com
 0.0.0.0 zmonei.com
 0.0.0.0 zmonline-relay.iocnt.net
-0.0.0.0 zmp-prod-euw1.zetaglobal.io
-0.0.0.0 zmp-proxy.eks-b.zme-prod-use1.zetaglobal.io
 0.0.0.0 zmqdez.ru
 0.0.0.0 zmrdf.eat.attntags.com
 0.0.0.0 zmu9n.rdtk.io
@@ -157135,6 +157074,7 @@
 0.0.0.0 zt2il.rttrk.com
 0.0.0.0 zt3bb9.cdn-settings.appsflyersdk.com
 0.0.0.0 zt3bb9.launches.appsflyersdk.com
+0.0.0.0 zt695womljuvuzthzn5qtbqvu3gt.cfd
 0.0.0.0 ztaayjgdzf.kameleoon.eu
 0.0.0.0 ztavm.customers.edgetag.io
 0.0.0.0 ztbiazom15.alphonso.tv
